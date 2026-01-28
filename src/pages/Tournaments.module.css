@@ -1,0 +1,51 @@
+.create {
+  gap: 8px;
+  display: flex;
+  align-items: center;
+  color: var(--clr-text-primary);
+}
+
+.empty {
+  font-style: italic;
+  color: var(--clr-text-soft);
+  margin: 12px 18px;
+}
+
+.buttonInner {
+  gap: 8px;
+  display: flex;
+  align-items: center;
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+}
+
+.myTournamentsHeader {
+  text-align: center;
+  margin-bottom: 18px;
+  color: var(--clr-primary-light-2);
+}
+
+.myTournamentsWrap {
+  width: fit-content;
+  margin: 8px auto;
+  padding: 12px 24px;
+  border: 1px dotted var(--clr-primary-dark-1);
+  border-radius: 12px;
+  margin-bottom: 24px;
+}
+
+.otherTournamentsWrap {
+  width: fit-content;
+  margin: auto;
+  padding: 8px 24px;
+}
+
+.loaderWrap {
+  padding: 64px;
+  display: flex;
+  justify-content: center;
+  height: fit-content;
+}

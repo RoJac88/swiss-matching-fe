@@ -1,0 +1,46 @@
+.container {
+  margin: 12px auto;
+  max-width: 1200px;
+  border-radius: 8px;
+  border: 1px solid var(--clr-background-4);
+  padding: 8px 12px;
+}
+
+.urlWrap {
+  flex-grow: 2;
+}
+
+.fedPreview {
+  margin-bottom: 10px;
+}
+
+.fedWrap {
+  display: flex;
+  max-width: 150px;
+  gap: 8px;
+  align-items: end;
+}
+
+.roundWrap {
+  max-width: 80px;
+  flex-shrink: 2;
+}
+
+.header {
+  text-align: center;
+}
+
+.row {
+  width: 100%;
+  margin: 8px 0;
+  display: flex;
+  gap: 32px;
+  align-items: end;
+}
+
+.flag {
+  display: flex;
+  gap: 8px;
+  justify-content: space-between;
+  align-items: center;
+}

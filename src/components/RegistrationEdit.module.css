@@ -1,0 +1,51 @@
+.container {
+  padding: 6px 22px;
+  border-radius: 8px;
+  border: 1px dotted var(--clr-primary);
+  background-color: var(--clr-background-2);
+  width: max-content;
+  margin-bottom: 8px;
+}
+
+.row {
+  display: flex;
+  margin: 8px 0;
+  gap: 12px;
+}
+
+.innerRow {
+  display: flex;
+  gap: 8px;
+  align-items: end;
+}
+
+.prev {
+  margin-top: 12px;
+}
+
+.prevItem {
+  width: max-content;
+  width: fit-content;
+  padding: 0 9px;
+  border-radius: 8px;
+  border: 1px dotted var(--clr-text-soft);
+  margin: 8px 0;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-top: 12px;
+}
+
+.buttonInner {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 12px;
+}

@@ -1,0 +1,60 @@
+.container {
+  display: flex;
+  justify-content: space-between;
+  z-index: 100;
+  padding: 8px 6px;
+  margin-bottom: 24px;
+  align-items: center;
+}
+
+.container a {
+  font-weight: normal;
+}
+
+.container a:hover {
+  text-decoration: none;
+}
+
+.register {
+  font-weight: bold;
+}
+
+.siteTitle {
+  display: flex;
+  gap: 12px;
+  font-size: 1.7rem;
+  color: var(--clr-text-soft);
+  align-items: center;
+  margin-left: 12px;
+}
+
+.buttonInner {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.userWrap {
+  color: var(--clr-text-soft);
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.username {
+  gap: 8px;
+  font-weight: bold;
+  align-items: center;
+  font-size: 18px;
+  display: flex;
+}
+
+.admin {
+  color: var(--clr-secondary);
+}
+
+@media print {
+  .container {
+    display: none;
+  }
+}

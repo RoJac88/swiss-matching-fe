@@ -1,0 +1,136 @@
+@media screen {
+  .rankTable {
+    width: 100%;
+    max-width: 1100px;
+    border-collapse: collapse;
+    background: var(--clr-background-1);
+    color: var(--clr-text-primary);
+    font-size: 0.94rem;
+    line-height: 1.4;
+    margin: 1rem 0;
+  }
+
+  .header {
+    font-weight: bold;
+    margin-top: 16px;
+  }
+
+  .rankTable th,
+  .rankTable td {
+    padding: 8px 14px;
+    border: 1px solid var(--clr-background-3);
+    text-align: center;
+  }
+
+  .rankTable thead th {
+    background: var(--clr-background-2);
+    color: var(--clr-primary-light-2);
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.82rem;
+    letter-spacing: 0.4px;
+  }
+
+  /* Column-specific styling */
+  .rank {
+    width: 70px;
+    font-weight: 600;
+    color: var(--clr-primary-light-1);
+  }
+
+  .title {
+    width: 60px;
+    color: var(--clr-primary);
+    font-weight: 600;
+  }
+
+  .player {
+    text-align: left;
+    padding-left: 16px;
+    font-weight: 500;
+    min-width: 220px;
+  }
+
+  .fide {
+    width: 110px;
+    font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+      monospace;
+  }
+
+  .fide a {
+    color: var(--clr-secondary-light);
+  }
+
+  .fide a:visited {
+    color: var(--clr-secondary-dark);
+  }
+
+  .fed {
+    width: 60px;
+    font-weight: 500;
+  }
+
+  .elo {
+    width: 80px;
+    font-weight: 700;
+    color: var(--clr-primary-light-2);
+  }
+
+  .status {
+    width: 100px;
+  }
+
+  .action {
+    width: 140px;
+  }
+
+  /* Row styling */
+  .rankTable tbody tr {
+    background: var(--clr-background-1);
+    transition: background-color 0.1s ease;
+  }
+
+  .rankTable tbody tr:nth-child(even) {
+    background: var(--clr-background-2);
+  }
+
+  .rankTable tbody tr:hover {
+    background: var(--clr-background-3);
+  }
+}
+
+@media print {
+  .header {
+    font-size: 1rem;
+    font-weight: bold;
+    margin: 0;
+  }
+
+  .rankTable {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    color: black;
+    font-size: 0.8rem;
+    margin-top: 0.2rem;
+    margin-bottom: 8px;
+  }
+
+  .rankTable th,
+  .rankTable td {
+    padding: 4px 3px;
+    border: 1px dotted black;
+    text-align: center;
+  }
+
+  .rankTable thead th {
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.82rem;
+    letter-spacing: 0.4px;
+  }
+
+  .fide a {
+    text-decoration: none;
+  }
+}

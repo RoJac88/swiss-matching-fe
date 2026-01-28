@@ -1,0 +1,33 @@
+.wrapper {
+  margin: 4px 0;
+  display: flex;
+  gap: 8px;
+  border-left: 4px solid transparent;
+  transition: border-color 400ms;
+  border-radius: 8px;
+  padding: 12px 4px;
+  color: var(--clr-text-primary);
+  cursor: pointer;
+  align-items: center;
+}
+
+.disabled {
+  color: var(--clr-text-soft);
+  text-decoration: line-through;
+  cursor: not-allowed;
+}
+
+.active {
+  border-color: var(--clr-primary-light);
+  color: var(--clr-primary);
+  cursor: default;
+}
+
+.wrapper:hover:not(.disabled):not(.active) {
+  border-color: var(--clr-primary-light-1);
+  text-decoration: underline;
+}
+
+.name {
+  text-transform: capitalize;
+}

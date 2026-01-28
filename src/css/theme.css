@@ -1,0 +1,58 @@
+:root {
+  --clr-background: hsl(240, 0%, 7%);
+  --clr-background-1: hsl(240, 6%, 10%);
+  --clr-background-2: hsl(240, 4%, 16%);
+  --clr-background-3: hsl(240, 6%, 26%);
+  --clr-background-4: hsl(240, 6%, 41%);
+
+  --clr-text-primary: whitesmoke;
+  --clr-text-soft: silver;
+
+  --clr-primary-light-3: hsl(198 100% 72%);
+  --clr-primary-light-2: hsl(198 100% 57%);
+  --clr-primary-light-1: hsl(200 98% 45%);
+  --clr-primary: hsl(200 98% 39%);
+  --clr-primary-dark-1: hsl(201 96% 32%);
+  --clr-primary-dark-2: hsl(201 90% 27%);
+  --clr-primary-dark-3: hsl(202 84% 18%);
+
+  --clr-secondary: hsl(16, 85%, 62%);
+  --clr-secondary-light: hsl(16, 90%, 72%);
+  --clr-secondary-dark: hsl(16, 78%, 48%);
+
+  --clr-danger: hsl(0 72% 51%);
+  --clr-danger-dark-1: hsl(0 66% 42%);
+
+  --clr-success: hsl(142, 70%, 48%);
+  --clr-success-dark-1: hsl(142, 68%, 40%);
+
+  --clr-warning: hsl(38, 92%, 52%);
+  --clr-warning-dark-1: hsl(38, 88%, 44%);
+
+  --clr-tourn-upcoming: hsl(200, 25%, 60%);
+  /* var(--clr-primary-light-3): */
+  --clr-tourn-running: hsl(198 100% 72%);
+  --clr-tourn-finished: hsl(165, 80%, 62%);
+}
+
+@media screen {
+  body {
+    background: var(--clr-background-3) linear-gradient(to bottom, var(--clr-background-2), var(--clr-background-1) 116px) no-repeat;
+    min-height: 99dvh;
+    color: var(--clr-text-primary);
+  }
+
+  a {
+    color: var(--clr-primary-light-2);
+    font-weight: bold;
+    text-decoration: none;
+  }
+
+  a:hover {
+    text-decoration: underline;
+  }
+
+  a:visited {
+    color: var(--clr-primary);
+  }
+}

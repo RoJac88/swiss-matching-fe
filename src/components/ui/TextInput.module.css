@@ -1,0 +1,70 @@
+.root {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  width: 100%;
+}
+
+.label {
+  color: var(--clr-text-soft);
+  font-size: 14px;
+  font-weight: 500;
+  user-select: none;
+}
+
+.label:has(+ .textArea) {
+  margin-top: 8px;
+}
+
+.input,
+.textArea {
+  display: inline-flex;
+  width: 100%;
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-size: 16px;
+  outline: none;
+  background-color: var(--clr-background);
+  border: 1px solid hsl(240 6% 90%);
+  color: var(--clr-text-primary);
+  transition: border-color 250ms, color 250ms;
+}
+
+.textArea {
+  width: 100%;
+  resize: none;
+}
+
+.input:hover,
+.textArea:hover {
+  border-color: hsl(240 5% 65%);
+}
+
+.input:focus-visible,
+.textArea:focus-visible {
+  outline: 2px solid var(--clr-primary);
+  outline-offset: 2px;
+}
+
+.input[data-invalid],
+.textArea[data-invalid] {
+  border-color: var(--clr-danger);
+  color: var(--clr-danger);
+}
+
+.input::placeholder,
+.textArea::placeholder {
+  color: var(--clr-text-soft);
+}
+
+.description {
+  color: var(--clr-text-soft);
+  font-size: 12px;
+  user-select: none;
+}
+
+.error {
+  color: var(--clr-danger);
+  font-size: 12px;
+  user-select: none;
+}

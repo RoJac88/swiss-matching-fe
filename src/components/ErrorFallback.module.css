@@ -1,0 +1,150 @@
+.container {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1rem;
+  background: var(--clr-background-1);
+  border-radius: 0.5rem;
+  margin: 2rem 0;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+}
+
+.buttonInner {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.content {
+  max-width: 640px;
+  text-align: center;
+}
+
+.iconStack {
+  position: relative;
+  width: 140px;
+  height: 140px;
+  margin: 0 auto 2rem;
+}
+
+.warningIcon {
+  font-size: 9rem;
+  color: var(--clr-danger);
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  opacity: 0.9;
+  z-index: 2;
+  animation: shake 0.8s cubic-bezier(0.36, 0.07, 0.19, 0.97) both infinite;
+}
+
+.knightIcon {
+  font-size: 11rem;
+  color: var(--clr-primary-dark-3);
+  opacity: 0.22;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) rotate(-15deg);
+  z-index: 1;
+}
+
+.title {
+  font-size: 3.5rem;
+  color: var(--clr-danger);
+  margin: 0 0 1rem;
+  font-weight: 900;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+.subtitle {
+  font-size: 1.4rem;
+  color: var(--clr-text-soft);
+  margin: 0 0 2rem;
+  line-height: 1.5;
+}
+
+.errorBox {
+  background: var(--clr-background);
+  border: 1px solid var(--clr-danger-dark-1);
+  border-radius: 0.5rem;
+  padding: 1.25rem;
+  margin: 0 auto 2.5rem;
+  max-width: 520px;
+  text-align: left;
+  font-size: 0.95rem;
+  color: var(--clr-text-soft);
+}
+
+.errorBox strong {
+  color: var(--clr-danger);
+  font-weight: bolder;
+  display: block;
+  margin-bottom: 0.6rem;
+}
+
+.errorMessage {
+  margin: 0;
+  white-space: pre-wrap;
+  word-break: break-all;
+  color: var(--clr-text-primary);
+  font-family: monospace;
+  background: var(--clr-background-2);
+  padding: 0.8rem;
+  border-radius: 0.35rem;
+  overflow-x: auto;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.btnRetry,
+.btnHome,
+.btnBrowse {
+  padding: 0.85rem 1.8rem;
+  border-radius: 0.4rem;
+  font-size: 1.05rem;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: none;
+}
+
+.hint {
+  color: var(--clr-text-soft);
+  font-size: 0.95rem;
+  opacity: 0.85;
+}
+
+/* Shake animation for warning icon */
+@keyframes shake {
+
+  10%,
+  90% {
+    transform: translate(-50%, -50%) translateX(-2px);
+  }
+
+  20%,
+  80% {
+    transform: translate(-50%, -50%) translateX(2px);
+  }
+
+  30%,
+  50%,
+  70% {
+    transform: translate(-50%, -50%) translateX(-4px);
+  }
+
+  40%,
+  60% {
+    transform: translate(-50%, -50%) translateX(4px);
+  }
+}

@@ -1,0 +1,118 @@
+@media screen {
+  .header {
+    font-weight: bold;
+    margin-top: 16px;
+  }
+
+  .standingsTable {
+    width: 100%;
+    max-width: 900px;
+    border-collapse: collapse;
+    background: var(--clr-background-1);
+    color: var(--clr-text-primary);
+    font-size: 0.95rem;
+    line-height: 1.4;
+    margin: 0.8rem 0;
+  }
+
+  .standingsTable th,
+  .standingsTable td {
+    padding: 10px 12px;
+    border: 1px solid var(--clr-background-3);
+    text-align: center;
+  }
+
+  .standingsTable thead th {
+    background: var(--clr-background-2);
+    color: var(--clr-primary-light-2);
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.82rem;
+    letter-spacing: 0.4px;
+  }
+
+  /* Column-specific widths & alignment */
+  .standingsTable th.pos,
+  .standingsTable td.pos {
+    width: 60px;
+    font-weight: 600;
+    color: var(--clr-primary-light-1);
+  }
+
+  .standingsTable th.player,
+  .standingsTable td.player {
+    text-align: left;
+    padding-left: 16px;
+    font-weight: 500;
+  }
+
+  .score {
+    width: 80px;
+    font-weight: 700;
+    color: var(--clr-primary-light-2);
+    font-size: 1.05rem;
+  }
+
+  .tb {
+    width: 70px;
+    color: var(--clr-text-soft);
+    font-size: 0.9rem;
+  }
+
+  /* Row styling */
+  .standingsTable tbody tr {
+    background: var(--clr-background-1);
+    transition: background-color 0.1s ease;
+  }
+
+  .standingsTable tbody tr:nth-child(even) {
+    background: var(--clr-background-2);
+  }
+
+  /* Top places subtle highlight (optional but nice touch) */
+  .standingsTable tbody tr:nth-child(1) {
+    background: hsl(200 40% 18%);
+    border-left: 3px solid var(--clr-secondary);
+  }
+
+  .standingsTable tbody tr:nth-child(2) {
+    background: hsl(200 30% 16%);
+  }
+
+  .standingsTable tbody tr:nth-child(3) {
+    background: hsl(200 25% 14%);
+  }
+}
+
+@media print {
+  .header {
+    font-size: 1rem;
+    font-weight: bold;
+    margin: 0;
+  }
+
+  .standingsTable {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    color: black;
+    font-size: 0.8rem;
+    margin-top: 0.2rem;
+    margin-bottom: 8px;
+  }
+
+  .standingsTable th,
+  .standingsTable td {
+    padding: 4px 3px;
+    border: 1px dotted black;
+    text-align: center;
+  }
+
+  .standingsTable thead th {
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.82rem;
+    letter-spacing: 0.4px;
+  }
+
+}

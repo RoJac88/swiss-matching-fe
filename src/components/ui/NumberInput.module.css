@@ -1,0 +1,77 @@
+.container {
+  width: 100%;
+  margin-top: 8px;
+}
+
+.root {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.label {
+  color: var(--clr-text-soft);
+  font-size: 14px;
+  font-weight: 500;
+  user-select: none;
+}
+
+.input {
+  display: inline-flex;
+  width: 100%;
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-size: 16px;
+  outline: none;
+  background-color: var(--clr-background);
+  border: 1px solid hsl(240 6% 90%);
+  color: var(--clr-text-primary);
+  transition:
+    border-color 250ms,
+    color 250ms;
+}
+
+.group {
+  position: relative;
+  border-radius: 6px;
+}
+
+.increment {
+  top: .25rem;
+  border-top-left-radius: .25rem;
+  border-top-right-radius: .25rem;
+}
+
+.decrement {
+  bottom: .25rem;
+  border-bottom-left-radius: .25rem;
+  border-bottom-right-radius: .25rem;
+}
+
+.increment,
+.decrement {
+  right: .25rem;
+  position: absolute;
+  height: 1rem;
+  width: 1rem;
+  background: rgba(0, 0, 0, 0.1);
+  cursor: default;
+}
+
+.increment:hover,
+.decrement:hover {
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.input:hover {
+  border-color: hsl(240 5% 65%);
+}
+
+.input:focus-visible {
+  outline: none;
+}
+
+.group:focus-within {
+  outline: 2px solid hsl(200 98% 39%);
+  outline-offset: 2px;
+}

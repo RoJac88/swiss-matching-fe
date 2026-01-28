@@ -1,0 +1,40 @@
+.root {
+  padding: 0 12px;
+}
+
+.row {
+  margin: 6px 0;
+  display: flex;
+  gap: 12px;
+  align-items: end;
+  max-width: 420px;
+  justify-content: space-between;
+}
+
+.buttonInner {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  min-width: max-content;
+}
+
+.title {
+  width: 130px;
+  margin-bottom: 5px;
+}
+
+.header {
+  text-align: center;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin: 8px 0;
+}
+
+.loaderWrap {
+  margin-top: 22px;
+  align-self: center;
+}

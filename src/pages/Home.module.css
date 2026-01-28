@@ -1,0 +1,119 @@
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  text-align: center;
+  padding: 4rem 0;
+  background: linear-gradient(to bottom, var(--clr-background-2), var(--clr-background-3));
+  border-radius: 0.5rem;
+  margin-bottom: 2rem;
+}
+
+.title {
+  display: flex;
+  gap: 16px;
+  align-items: top;
+  justify-content: center;
+  font-size: 3rem;
+  color: var(--clr-primary-light-2);
+  margin-bottom: 1rem;
+}
+
+.subtitle {
+  font-size: 1.5rem;
+  color: var(--clr-text-soft);
+  margin-bottom: 2rem;
+}
+
+.ctaButtons {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.buttonInner {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.features {
+  flex: 1;
+}
+
+.featuresTitle {
+  text-align: center;
+  font-size: 2rem;
+  color: var(--clr-primary-light-2);
+  margin-bottom: 2rem;
+}
+
+.featuresGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.featureCard {
+  border: 1px solid var(--clr-background-2);
+  background-color: var(--clr-background-1);
+  padding: 1.5rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+  transition: all 0.25s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.featureCard:hover {
+  transform: translateY(-6px) scale(1.03);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.25);
+  border: 1px solid var(--clr-primary-light-2);
+}
+
+.featureIcon {
+  font-size: 1.4rem;
+  color: var(--clr-primary-light-1);
+  margin-right: 0.75rem;
+  vertical-align: middle;
+}
+
+.featureCard h3 {
+  font-size: 1.25rem;
+  color: var(--clr-primary-light-1);
+  margin-bottom: 0.75rem;
+  display: flex;
+  align-items: center;
+}
+
+/* Optional: subtle shine effect on hover (modern feel) */
+.featureCard::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(120deg,
+      transparent,
+      rgba(255, 255, 255, 0.12),
+      transparent);
+  transition: left 0.6s;
+}
+
+.featureCard:hover::before {
+  left: 150%;
+}
+
+.footer {
+  text-align: center;
+  padding: 1rem 0;
+  color: var(--clr-text-soft);
+  margin-top: auto;
+}

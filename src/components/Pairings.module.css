@@ -1,0 +1,177 @@
+@media screen {
+  .roundWrap {
+    display: flex;
+    gap: 32px;
+    align-items: top;
+  }
+
+  .editPairings {
+    padding: 6px 22px;
+    padding-top: 2px;
+    border-radius: 8px;
+    border: 1px dotted var(--clr-primary);
+    background-color: var(--clr-background-2);
+    width: max-content;
+    margin: 8px 0;
+  }
+
+  .editHeader {
+    font-size: 0.7rem;
+    font-weight: bold;
+    margin-bottom: 8px;
+    margin-left: -12px;
+    text-transform: uppercase;
+  }
+
+  .editActions {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+  }
+
+  .inactiveScoreWrap {
+    margin: 6px 0;
+    padding: 0 8px;
+    border-radius: 6px;
+    border: 1px dotted var(--clr-text-soft);
+  }
+
+  .buttonInner {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+  }
+
+  .header {
+    font-weight: bold;
+  }
+
+  .swissTable {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--clr-background-1);
+    color: var(--clr-text-primary);
+    font-size: 0.92rem;
+    line-height: 1.1;
+    margin-top: 1rem;
+    margin-bottom: 8px;
+  }
+
+  .swissTable th,
+  .swissTable td {
+    padding: 12px 14px;
+    border: 1px solid var(--clr-background-3);
+    text-align: center;
+  }
+
+  .swissTable td.selectResult {
+    padding: 4px;
+  }
+
+  .selectWrap {
+    display: flex;
+    gap: 16px;
+    width: 120px;
+    margin: auto;
+    align-items: center;
+  }
+
+  .swissTable thead th {
+    background: var(--clr-background-2);
+    color: var(--clr-primary-light-2);
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.82rem;
+    letter-spacing: 0.4px;
+  }
+
+  /* Row styling */
+  .swissTable tbody tr {
+    background: var(--clr-background-1);
+    transition: background-color 0.08s ease;
+  }
+
+  .swissTable tbody tr:nth-child(even) {
+    background: var(--clr-background-2);
+  }
+
+  /* Hover only – keeps it calm */
+  .swissTable tbody tr:hover {
+    background: var(--clr-background-3);
+  }
+
+  /* Special cells */
+  .boardNumber {
+    color: var(--clr-text-soft);
+    font-weight: 500;
+    width: 60px;
+  }
+
+  .playerName {
+    text-align: left;
+    font-weight: 500;
+  }
+
+  .white::after {
+    content: " ♔";
+    color: var(--clr-text-primary);
+    opacity: 0.7;
+    margin-left: 4px;
+    font-size: 0.9em;
+  }
+
+  .black::after {
+    content: " ♚";
+    color: var(--clr-primary-dark-1);
+    opacity: 0.7;
+    margin-left: 4px;
+    font-size: 0.9em;
+  }
+
+  .result {
+    font-weight: 600;
+    min-width: 50px;
+  }
+}
+
+@media print {
+  .header {
+    font-size: 1rem;
+    font-weight: bold;
+    margin: 0;
+  }
+
+  .swissTable {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    color: black;
+    font-size: 0.8rem;
+    margin-top: 0.2rem;
+    margin-bottom: 8px;
+  }
+
+  .swissTable th,
+  .swissTable td {
+    padding: 4px 3px;
+    border: 1px dotted black;
+    text-align: center;
+  }
+
+  .swissTable thead th {
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.82rem;
+    letter-spacing: 0.4px;
+  }
+
+  .swissTable thead tr th:nth-child(1) {
+    visibility: hidden;
+  }
+
+  .selectResult,
+  .editPairings,
+  .roundWrap {
+    display: none;
+  }
+}
