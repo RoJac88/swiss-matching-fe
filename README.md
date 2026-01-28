@@ -3,7 +3,7 @@
 Modern web application for creating, managing, and sharing **Swiss-system chess tournaments**.
 
 This is the **frontend** repository built with **SolidJS**.  
-The backend (API, data storage, Swiss pairing logic) lives in a separate repository: TODO
+The backend (API, data storage, Swiss pairing logic) lives in a separate repository: [Swiss Matching Backend](https://github.com/RoJac88/swiss-matching)
 
 ## Features
 
