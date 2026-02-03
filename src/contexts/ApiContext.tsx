@@ -2,7 +2,7 @@ import { createContext, createSignal, JSXElement, useContext } from "solid-js";
 import type { NewPlayer, NewRegistration, NewTournament } from "./apiTypes";
 import { ToastList, showToast } from "../components/ui/ToastList";
 
-const baseUrl = 'http://localhost:3001'
+const baseUrl = import.meta.env.VITE_API_URL;
 
 function makeApiContext() {
   const initialUsername = localStorage.getItem('username');
