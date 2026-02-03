@@ -1,17 +1,26 @@
-import { createContext, createSignal, JSXElement, useContext } from "solid-js";
+import { createContext, createEffect, createSignal, JSXElement, useContext } from "solid-js";
 import type { NewPlayer, NewRegistration, NewTournament } from "./apiTypes";
 import { ToastList, showToast } from "../components/ui/ToastList";
+import { jwtDecode, type JwtPayload } from "jwt-decode";
+
+type JwtClaims = JwtPayload & { role: string; username: string };
 
 const baseUrl = import.meta.env.VITE_API_URL;
 
 function makeApiContext() {
-  const initialUsername = localStorage.getItem('username');
-  const initialToken = localStorage.getItem('token');
-  const initialRole = localStorage.getItem('role');
-  const [username, setUsername] = createSignal(initialUsername);
-  const [token, setToken] = createSignal(initialToken);
-  const [role, setRole] = createSignal(initialRole);
+  const [username, setUsername] = createSignal<string | null>(null);
+  const [token, setToken] = createSignal<string | null>(null);
+  const [role, setRole] = createSignal<string | null>(null);
   const getHeaders = () => ({ 'Content-Type': 'application/json', 'Authorization': `Bearer ${token()}` });
+
+  createEffect(() => {
+    const jwtToken = token() || localStorage.getItem('token');
+    if (!jwtToken) return;
+    if (!token()) setToken(jwtToken);
+    const decoded = jwtDecode<JwtClaims>(jwtToken);
+    setRole(decoded.role);
+    setUsername(decoded.username)
+  })
 
   const getPayloadOrThrow = async (response: Response) => {
     const json = await response.json();
@@ -36,10 +45,6 @@ function makeApiContext() {
     const payload = await getPayloadOrThrow(response);
     setToken(payload.token);
     localStorage.setItem('token', payload.token);
-    setUsername(username);
-    localStorage.setItem('username', username);
-    setRole(payload.role);
-    localStorage.setItem('role', payload.role);
   }
 
   const logout = () => {
